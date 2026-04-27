@@ -1,4 +1,4 @@
-# ProyectoBacked
+# Prodify
 
 Aplicacion Laravel orientada a un catalogo de productos, con renderizado web y estructura lista para escalar.
 
