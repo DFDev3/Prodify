@@ -1,2 +1,10 @@
 /vendor
 composer.lock
+.env
+.env.backup
+.env.production
+/node_modules
+/public/build
+/public/hot
+/storage/*.key
+.phpunit.result.cache
